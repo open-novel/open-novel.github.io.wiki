@@ -1,5 +1,7 @@
 # [openノベルプレイヤー](http://open-novel.github.io/)
 
+このプレイヤーはJavaScriptで書かれています。遊ぶときはJavaScriptの動作を許可してください。
+
 ## このアプリケーションの利用について
 
 [プレイヤー](http://open-novel.github.io/Player)内のファイルはパブリックドメイン（CC0）で、商用非商用問わず改変や再頒布、転用が可能です。
