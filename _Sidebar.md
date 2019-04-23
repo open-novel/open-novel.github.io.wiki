@@ -1,4 +1,4 @@
-1. [**はじめに**](https://github.com/open-novel/open-novel.github.io/wiki/Home)  
+1. [**はじめに**](https://github.com/open-novel/open-novel.github.io/wiki/Home)
 ***
 1. [おーぷんでエロゲ作ろうぜとは](https://github.com/open-novel/open-novel.github.io/wiki/おーぷんでエロゲ作ろうぜとは)  
 1. [作品のインストール](https://github.com/open-novel/open-novel.github.io/wiki/作品のインストール)  
