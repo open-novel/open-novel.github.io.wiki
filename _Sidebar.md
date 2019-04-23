@@ -1,4 +1,5 @@
-1. [はじめに](https://github.com/open-novel/open-novel.github.io/wiki/Home)  
+1. [**はじめに**](https://github.com/open-novel/open-novel.github.io/wiki/Home)  
+***
 1. [おーぷんでエロゲ作ろうぜとは](https://github.com/open-novel/open-novel.github.io/wiki/おーぷんでエロゲ作ろうぜとは)  
 1. [作品のインストール](https://github.com/open-novel/open-novel.github.io/wiki/作品のインストール)  
 1. [操作チュートリアル](https://github.com/open-novel/open-novel.github.io/wiki/チュートリアル・操作)  
@@ -13,3 +14,4 @@
 1. [プロジェクト経緯](https://github.com/open-novel/open-novel.github.io/wiki/プロジェクト経緯)  
 1. [メモ](https://github.com/open-novel/open-novel.github.io/wiki/メモ)  
 1. [用語集](https://github.com/open-novel/open-novel.github.io/wiki/用語集)  
+**
